@@ -1,0 +1,9 @@
+buildscript {
+    repositories {
+        google { content { includeGroupByRegex('com[.]android.*'); includeGroupByRegex('androidx.*'); includeGroupByRegex('com[.]google[.]testing.*') } }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.10.1'
+    }
+}

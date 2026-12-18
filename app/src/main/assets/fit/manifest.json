@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "TingTV official player layout",
+  "version": "1.0.0",
+  "browser_specific_settings": { "gecko": { "id": "layout@tingtv.local" } },
+  "permissions": ["nativeMessaging", "nativeMessagingFromContent", "geckoViewAddons"],
+  "content_scripts": [{
+    "matches": ["https://www.yangshipin.cn/tv/*", "https://tv.cctv.com/live/*"],
+    "js": ["layout.js", "bridge.js"],
+    "run_at": "document_end",
+    "all_frames": false
+  }]
+}
